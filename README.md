@@ -1,16 +1,21 @@
 # Real-Time Network Intrusion & DDoS Detection
 
-[![CI](https://github.com/AdityaKrishnamurthy/DSA-MiniProject/actions/workflows/ci.yml/badge.svg)](https://github.com/AdityaKrishnamurthy/DSA-MiniProject/actions/workflows/ci.yml)
+[![CI](https://github.com/AdityaKrishnamurthy/RealTime-Intrusion-Detection/actions/workflows/ci.yml/badge.svg)](https://github.com/AdityaKrishnamurthy/RealTime-Intrusion-Detection/actions/workflows/ci.yml)
+[![Live Demo](https://img.shields.io/badge/demo-live-ff4b4b)](https://realtime-intrusion-detection.streamlit.app/)
 
 This project scores replayed network-flow records as they stream. Kafka carries the events,
 Isolation Forest scores each flow, SQLite stores the results, and Streamlit updates the dashboard
 every two seconds.
 
-[Start the replay](#replay-demo) · [Run the Kafka pipeline](#how-to-run-it) · [Compare model results](docs/real_results.md)
+**[Live Replay Demo](https://realtime-intrusion-detection.streamlit.app/)** · [Run the Kafka pipeline](#how-to-run-it) · [Compare model results](docs/real_results.md)
 
 ## Replay demo
 
-The hosted URL and 20-second walkthrough will be added after deployment. Run the hosted dashboard locally with `python -m streamlit run dashboard/replay.py`. Choose a synthetic or CIC-IDS2017 recording and select **Play replay**. Each sample has 120 scored flows and anonymized source aliases. The demo uses stored scores and starts without Kafka.
+**Live demo:** [https://realtime-intrusion-detection.streamlit.app/](https://realtime-intrusion-detection.streamlit.app/)
+
+> Hosted on Streamlit's free tier; if the app is asleep, click **Yes, get this app back up!** and wait ~30 seconds.
+
+Run the hosted dashboard locally with `python -m streamlit run dashboard/replay.py`. Choose a synthetic or CIC-IDS2017 recording and select **Play replay**. Each sample has 120 scored flows and anonymized source aliases. The demo uses stored scores and starts without Kafka.
 
 <!-- GIF placeholder: play the synthetic sample from the normal baseline through the critical alert and incident feed. -->
 
