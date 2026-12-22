@@ -9,6 +9,16 @@ every two seconds.
 
 **[Live Replay Demo](https://realtime-intrusion-detection.streamlit.app/)** · [Run the Kafka pipeline](#how-to-run-it) · [Compare model results](docs/real_results.md)
 
+## Screenshots
+
+**Synthetic replay dashboard and threat indicators**
+
+![RealTime-Intrusion-Detection: Synthetic replay dashboard and threat indicators](docs/screenshots/overview.jpg)
+
+**Recorded throughput and anomaly charts**
+
+![RealTime-Intrusion-Detection: Recorded throughput and anomaly charts](docs/screenshots/detail.jpg)
+
 ## Replay demo
 
 **Live demo:** [https://realtime-intrusion-detection.streamlit.app/](https://realtime-intrusion-detection.streamlit.app/)
